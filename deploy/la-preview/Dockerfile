@@ -53,6 +53,7 @@ RUN composer install \
     && rm -rf /root/.composer/cache
 
 COPY deploy/la-preview/nginx/default.conf /etc/nginx/conf.d/default.conf
+RUN rm -f /etc/nginx/sites-enabled/default
 COPY deploy/la-preview/php.ini /usr/local/etc/php/conf.d/99-sspanel.ini
 COPY deploy/la-preview/supervisord.conf /etc/supervisor/conf.d/sspanel.conf
 COPY deploy/la-preview/entrypoint.sh /usr/local/bin/sspanel-entrypoint

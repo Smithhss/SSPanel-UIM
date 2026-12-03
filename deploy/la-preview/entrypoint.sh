@@ -8,6 +8,8 @@ if [ ! -f "$ROOT/config/appprofile.php" ]; then
 fi
 
 php /usr/local/bin/sspanel-render-config.php
+chown www-data:www-data "$ROOT/config/.config.php"
+chmod 0640 "$ROOT/config/.config.php"
 
 mkdir -p \
     "$ROOT/storage/framework/smarty/cache" \
