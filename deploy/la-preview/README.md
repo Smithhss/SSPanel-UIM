@@ -28,9 +28,10 @@ source .env
 初始化动作：
 
 1. 等待 MariaDB 可连接。
-2. 空库执行 `php xcat Migration new`。
-3. 执行 `php xcat Tool importSetting` 写入设置项。
-4. 使用 `.env` 的 `ADMIN_EMAIL` / `ADMIN_PASSWORD` 创建管理员。
+2. 空库执行 `php xcat Migration new` 初始化基础表。
+3. 执行 `php xcat Migration latest` 补齐后续迁移。
+4. 执行 `php xcat Tool importSetting` 写入设置项。
+5. 使用 `.env` 的 `ADMIN_EMAIL` / `ADMIN_PASSWORD` 创建管理员。
 
 ## 全局 Nginx
 

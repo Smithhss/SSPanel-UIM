@@ -9,6 +9,7 @@ if ! docker compose exec -T web php /var/www/html/deploy/la-preview/database-ini
     docker compose exec -T web php xcat Migration new
 fi
 
+docker compose exec -T web php xcat Migration latest
 docker compose exec -T -w /var/www/html web php xcat Tool importSetting
 
 if ! docker compose exec -T web php /var/www/html/deploy/la-preview/admin-exists.php; then
