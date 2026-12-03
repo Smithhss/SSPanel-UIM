@@ -6,6 +6,7 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends \
         ca-certificates \
         curl \
+        libgmp-dev \
         libonig-dev \
         libxml2-dev \
         libyaml-dev \
@@ -15,6 +16,7 @@ RUN apt-get update \
         unzip \
     && docker-php-ext-install -j"$(nproc)" \
         bcmath \
+        gmp \
         mbstring \
         pdo_mysql \
         xml \
