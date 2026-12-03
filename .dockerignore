@@ -1,0 +1,12 @@
+.git
+.github
+.idea
+.vscode
+node_modules
+vendor
+deploy/la-preview/.env
+deploy/la-preview/.env.*
+!deploy/la-preview/.env.example
+storage/framework/smarty/cache/*
+storage/framework/smarty/compile/*
+storage/framework/twig/cache/*
